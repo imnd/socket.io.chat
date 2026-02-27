@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS"
+  },
+  "rootDir": "./src/backend",
+  "files": [
+    "src/backend/server.ts"
+  ],
+  "exclude": [
+    "./node_modules"
+  ]
+}
